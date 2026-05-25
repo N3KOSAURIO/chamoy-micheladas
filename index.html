@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="es">
+<!--<< Header Area >>-->
+
+<head>
+    <!-- ========== Meta Tags ========== -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Chamoy</title>
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <style>
+        /* Estilo para ocultar productos que no coinciden con el filtro */
+        .hidden { display: none !important; }
+        .filter-btn { cursor: pointer; transition: 0.3s; }
+        .filter-btn:hover { color: #d94c27; }
+        .active-filter { font-weight: bold; color: #d94c27 !important; }
+    </style>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="gramentheme">
+    
+    <!-- ======== Page title ============ -->
+    
+    <!--<< Favcion >>-->
+    <link rel="shortcut icon" href="assets/img/favicon.png">
+    <!--<< Bootstrap min.css >>-->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <!--<< All Min Css >>-->
+    <link rel="stylesheet" href="assets/css/all.min.css">
+    <!--<< Animate.css >>-->
+    <link rel="stylesheet" href="assets/css/animate.css">
+    <!--<< Magnific Popup.css >>-->
+    <link rel="stylesheet" href="assets/css/magnific-popup.css">
+    <!--<< MeanMenu.css >>-->
+    <link rel="stylesheet" href="assets/css/meanmenu.css">
+    <!--<< Swiper Bundle.css >>-->
+    <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+    <!--<< Nice Select.css >>-->
+    <link rel="stylesheet" href="assets/css/nice-select.css">
+    <!--<< Main.css >>-->
+    <link rel="stylesheet" href="assets/css/main.css">
+</head>
+
+<body class="bg-color2">
+
+    <!-- Preloader Start -->
+    <div id="preloader" class="preloader">
+        <div class="animation-preloader">
+            <div class="spinner">
+            </div>
+            <div class="txt-loading">
+                <span data-text-preloader="C" class="letters-loading">
+                    C
+                </span>
+                <span data-text-preloader="H" class="letters-loading">
+                    H
+                </span>
+                <span data-text-preloader="A" class="letters-loading">
+                    A
+                </span>
+                <span data-text-preloader="O" class="letters-loading">
+                    M
+                </span>
+                <span data-text-preloader="O" class="letters-loading">
+                    O
+                </span>
+                <span data-text-preloader="Y" class="letters-loading">
+                    Y
+                </span>
+            </div>
+            <p class="text-center">Cargando</p>
+        </div>
+        <div class="loader">
+            <div class="row">
+                <div class="col-3 loader-section section-left">
+                    <div class="bg"></div>
+                </div>
+                <div class="col-3 loader-section section-left">
+                    <div class="bg"></div>
+                </div>
+                <div class="col-3 loader-section section-right">
+                    <div class="bg"></div>
+                </div>
+                <div class="col-3 loader-section section-right">
+                    <div class="bg"></div>
+                </div>
+                
+                
+            </div>
+        </div>
+    </div>
+
+    
+
+    <!-- Back To Top Start -->
+    <button id="back-top" class="back-to-top">
+        <i class="fa-regular fa-arrow-up"></i>
+    </button>
+
+    <!-- Offcanvas Area Start -->
+    <div class="fix-area">
+        <div class="offcanvas__info">
+            <div class="offcanvas__wrapper">
+                <div class="offcanvas__content">
+                    <div class="offcanvas__top mb-5 d-flex justify-content-between align-items-center">
+                        <div class="offcanvas__logo">
+                            <a href="shop-list.html">
+                                <img src="assets/img/logo/Diseño sin título.png" alt="logo-img">
+                            </a>
+                        </div>
+                        <div class="offcanvas__close">
+                            <button>
+                                <i class="fas fa-times"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <p class="text d-none d-lg-block">
+                        Chamoy te ofrece una experiencia en cada bocado
+                    </p>
+                    <div class="offcanvas-gallery-area d-none d-xl-block">
+                        <div class="offcanvas-gallery-items">
+                            <a href="assets/img/header/01.jpg" class="offcanvas-image img-popup">
+                                <img src="assets/img/header/01.jpg" alt="gallery-img">
+                            </a>
+                            <a href="assets/img/header/02.jpg" class="offcanvas-image img-popup">
+                                <img src="assets/img/header/02.jpg" alt="gallery-img">
+                            </a>
+                            <a href="assets/img/header/03.jpg" class="offcanvas-image img-popup">
+                                <img src="assets/img/header/03.jpg" alt="gallery-img">
+                            </a>
+                        </div>
+                        <div class="offcanvas-gallery-items">
+                            <a href="assets/img/header/04.jpg" class="offcanvas-image img-popup">
+                                <img src="assets/img/header/04.jpg" alt="gallery-img">
+                            </a>
+                            <a href="assets/img/header/05.jpg" class="offcanvas-image img-popup">
+                                <img src="assets/img/header/05.jpg" alt="gallery-img">
+                            </a>
+                            <a href="assets/img/header/06.jpg" class="offcanvas-image img-popup">
+                                <img src="assets/img/header/06.jpg" alt="gallery-img">
+                            </a>
+                        </div>
+                    </div>
+                    <div class="mobile-menu fix mb-3"></div>
+                    <div class="offcanvas__contact">
+                        <h4>Información de contacto</h4>
+                        <ul>
+                            <li class="d-flex align-items-center">
+                                <div class="offcanvas__contact-icon">
+                                    <i class="fal fa-map-marker-alt"></i>
+                                </div>
+                                <div class="offcanvas__contact-text">
+                                    <a target="_blank" href="https://maps.app.goo.gl/YEhGZXxb8MVG7f698">La milagrosa</a>
+                                </div>
+                            </li>
+                            <li class="d-flex align-items-center">
+                                <div class="offcanvas__contact-icon mr-15">
+                                    <i class="fal fa-envelope"></i>
+                                </div>
+                                <div class="offcanvas__contact-text">
+                                    <a href="tel:+013-003-003-9993"><span
+                                            class="chamoymicheladas@gmail.com">chamoymicheladas@gmail.com</span></a>
+                                </div>
+                            </li>
+                            <li class="d-flex align-items-center">
+                                <div class="offcanvas__contact-icon mr-15">
+                                    <i class="fal fa-clock"></i>
+                                </div>
+                                <div class="offcanvas__contact-text">
+                                    <a target="_blank" href="#">Miercoles-Domingp, 04pm - 11pm</a>
+                                </div>
+                            </li>
+                            <li class="d-flex align-items-center">
+                                <div class="offcanvas__contact-icon mr-15">
+                                    <i class="far fa-phone"></i>
+                                </div>
+                                <div class="offcanvas__contact-text">
+                                    <a href="tel:+11002345909">+11002345909</a>
+                                </div>
+                            </li>
+                        </ul>
+                        <div class="header-button mt-4">
+                            <a href="shop.html" class="theme-btn">
+                                <span class="button-content-wrapper d-flex align-items-center justify-content-center">
+                                    <span class="button-icon"><i
+                                            class="fa-sharp fa-regular fa-cart-shopping bg-transparent text-white me-2"></i></span>
+                                    <span class="button-text">Hacer pedido</span>
+                                </span>
+                            </a>
+                        </div>
+                        <div class="social-icon d-flex align-items-center">
+                            <a href="https://www.instagram.com/chamoy_micheladas_shots?igsh=MTF5bTc4MDhsOG0waQ=="><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-f"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="offcanvas__overlay"></div>
+
+    <!-- Header Section Start -->
+    <header class="header-section">
+        <div class="black-bg"></div>
+        <div class="red-bg"></div>
+        <div class="container-fluid">
+            <div class="main-header-wrapper">
+                <div class="logo-image">
+                    <a href="index.html">
+                        <img src="assets/img/logo/logo.svg" alt="img">
+                    </a>
+                </div>
+                <div class="main-header-items">
+                    <div class="header-top-wrapper">
+                        <span><i class="fa-regular fa-clock"></i> 04:00 pm - 11:00 pm</span>
+                        <div class="social-icon d-flex align-items-center">
+                            <span>Siguenos:</span>
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div id="header-sticky" class="header-1">
+                        <div class="mega-menu-wrapper">
+                            <div class="header-main">
+                                <div class="logo">
+                                    <a href="index.html" class="header-logo">
+                                        <img src="assets/img/logo/logo.svg" alt="logo-img">
+                                    </a>
+                                </div>
+                                <div class="header-left">
+                                    <div class="mean__menu-wrapper">
+                                        <div class="main-menu">
+                                            <nav id="mobile-menu">
+                                                <ul>
+                                                    <li class="has-dropdown active menu-thumb">
+                                                        <a href="index.html">
+                                                            Inicio
+                                                        </a>
+                                                        
+                                                    </li>
+                                                    
+                                                    <li class="has-dropdown">
+                                                        <a href="reservation.html">
+                                                            Reservación
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a href="404.html">
+                                                            Blog
+                                                        </a> 
+                                                    </li>
+                                                    <li>
+                                                        <a href="contact.html">
+                                                            Contactanos
+                                                        </a>
+                                                    </li>
+                                                </ul>
+                                            </nav>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="header-right d-flex justify-content-end align-items-center">
+                                    
+
+                                    <a class="theme-btn" href="index.html">Ordena Ahora! <i
+                                            class="fa-sharp fa-regular fa-arrow-right"></i></a>
+                                    <div class="header__hamburger d-xl-block my-auto">
+                                        <div class="sidebar__toggle">
+                                            <i class="fas fa-bars"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+  
+
+    <!-- Breadcumb Section   S T A R T -->
+    <div class="breadcumb-section">
+        <div class="breadcumb-wrapper">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <div class="breadcumb-content">
+                            <h1 class="breadcumb-title">Chamoy</h1>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Shop Section S T A R T -->
+    <div class="shop-section section-padding fix">
+        <div class="shop-wrapper style1">
+            <div class="container">
+                <div class="row">
+                    <div class="col-xl-3 col-lg-4 order-2 order-md-1 wow fadeInUp" data-wow-delay=".3s">
+                        <div class="main-sidebar">
+                            <div class="single-sidebar-widget">
+                            <h5 class="widget-title">Categorías</h5>
+                            <ul class="tagcloud">
+                                <li><a class="filter-btn active-filter" data-filter="all">Todos</a></li>
+                                <li><a class="filter-btn" data-filter="cebiche">Cebiche</a></li>
+                                <li><a class="filter-btn" data-filter="doriloco">Dorilocos</a></li>
+                                <li><a class="filter-btn" data-filter="bebidas">Bebidas</a></li>
+                                <li><a class="filter-btn" data-filter="picadas">Picadas</a></li>
+                                <li><a class="filter-btn" data-filter="michelada frutal">Micheladas frutales</a></li>
+                                <li><a class="filter-btn" data-filter="michelada envenenada">Micheladas envenenadas</a></li>
+                                <li><a class="filter-btn" data-filter="michelada especial">Micheladas Especiales</a></li>
+                                
+                            </ul>
+                        </div>
+                        </div>
+                    </div>
+
+
+                    <div class="col-xl-9 col-lg-8 order-1 order-md-2 wow fadeInUp" data-wow-delay=".5s">
+                        
+                        <div class="dishes-card-wrap style3" id="product-grid">
+                        
+                        <div class="dishes-card style4" data-category="hamburguesa">
+                            <div class="dishes-thumb">
+                                <img width="167" height="162" src="assets/img/dishes/burguer 2.jpg" alt="thumb">
+                            </div>
+                            <div class="dishes-content">
+                                <h3>Burger Chorimoy</h3>
+                                <div class="text">Chorizo, Carne 150gr artesanal, queso mosarella, queso crema, lechuga, tómate, cebolla caramalizada "papas a la francesa"</div>
+                                <h6>$14.900</h6>
+                                <a href="https://wa.me/573205752841?text=%C2%A1Hola%20Chamoy%21%20Me%20gustar%C3%ADa%20hacer%20un%20pedido%20de%3A%20Burger%20Chorimoy" class="theme-btn style6">Hacer pedido</a>
+                            </div>
+                        </div>
+
+                        
+
+                        <div class="dishes-card style4" data-category="hamburguesa">
+                            <div class="dishes-thumb">
+                                <img width="167" height="162" src="assets/img/dishes/burguer 2.jpg" alt="thumb">
+                            </div>
+                            <div class="dishes-content">
+                                <h3>Burguer Chamoy</h3>
+                                <div class="text">Chicharrón en salsa de tamarindo, carne 150g artesanal, Queso Crema, Lechuga, Tómate, Cebolla Caramelizada "Papas a la francesa"</div>
+                                <h6>$24.900</h6>
+                                <a href="https://wa.me/573205752841?text=%C2%A1Hola%20Chamoy%21%20Me%20gustar%C3%ADa%20hacer%20un%20pedido%20de%3A%20Burger%20Chamoy" class="theme-btn style6">Hacer pedido</a>
+                            </div>
+                        </div>
+
+                        <div class="dishes-card style4" data-category="doriloco">
+                            <div class="dishes-thumb">
+                                <img width="167" height="162" src="assets/img/dishes/dorilocos.jpg" alt="thumb">
+                            </div>
+                            <div class="dishes-content">
+                                <h3>Dorilocos</h3>
+                                <div class="text">Carne molida o pollo, pico de gallo, guacamole,  queso costeño, doritos, salsa al gusto, rosada, roja, chamoy papas a la francesa </div>
+                                <h6>$17.000</h6>
+                                <a href="#" class="theme-btn style6">Hacer pedido</a>
+                            </div>
+                        </div>
+
+                        <div class="dishes-card style4" data-category="cebiche">
+                            <div class="dishes-thumb">
+                                <img src="assets/img/dishes/chicharron.jpg" alt="thumb">
+                            </div>
+                            <div class="dishes-content">
+                                <h3>Cebiche de Chicharrón</h3>
+                                <div class="text">Chicharrón al Barril, Ensalada, cevichera, guacamole, mango, plaatanito crocante, salsa chamoy, limon, tajín.</div>
+                                <h6>$15.000</h6>
+                                <a href="https://wa.me/573205752841?text=%C2%A1Hola%20Chamoy%21%20Me%20gustar%C3%ADa%20hacer%20un%20pedido%20de%20Cebiche%20de%20cicharron" class="theme-btn style6">Hacer pedido</a>
+                            </div>
+                        </div>
+
+                        <div class="dishes-card style4" data-category="picadas">
+                            <div class="dishes-thumb">
+                                <img src="assets/img/dishes/dishes2_4.png" alt="thumb">
+                            </div>
+                            <div class="dishes-content">
+                                <h3>Picada Mixta</h3>
+                                <div class="text">Chicharrón al barril, chorizo, butifarra, papas a la francesa, arepa y salsas de la casa</div>
+                                <h6>$25.000</h6>
+                                <a href="https://wa.me/573205752841?text=%C2%A1Hola%20Chamoy%21%20Me%20gustar%C3%ADa%20hacer%20un%20pedido%20de%3A%20Picada%20Mixta" class="theme-btn style6">Hacer pedido</a>
+                            </div>
+                        </div>
+
+                        <div class="dishes-card style4" data-category="picadas">
+                            <div class="dishes-thumb">
+                                <img src="assets/img/dishes/dishes2_4.png" alt="thumb">
+                            </div>
+                            <div class="dishes-content">
+                                <h3>Salchi papa</h3>
+                                <div class="text">Papas a la francesa, trasos de platano maduro, salchica zenú, tocineta,queso mozarella y salsas de la casa</div>
+                                <h6>$14.000</h6>
+                                <a href="#" class="theme-btn style6">Hacer pedido</a>
+                            </div>
+                        </div>
+
+                        <div class="dishes-card style4" data-category="michelada frutal">
+                            <div class="dishes-thumb">
+                                <img src="assets/img/dishes/dishes2_3.png" alt="thumb">
+                            </div>
+                            <div class="dishes-content">
+                                <h3>Mango</h3>
+                                <div class="text">Borde Chamoy, escarchado de salimón o azúcar, mango picado, saborizante de mango, limón, zoda o cerveza.</div>
+                                <h6>$10.000 - 12.000</h6>
+                                <a href="https://wa.me/573205752841?text=%C2%A1Hola%20Chamoy%21%20Me%20gustar%C3%ADa%20hacer%20un%20pedido%20de%3A%20Salchi%20papa" class="theme-btn style6">Hacer pedido</a>
+                            </div>
+                        </div>
+
+                        <div class="dishes-card style4" data-category="michelada frutal">
+                            <div class="dishes-thumb">
+                                <img src="assets/img/dishes/dishes2_3.png" alt="thumb">
+                            </div>
+                            <div class="dishes-content">
+                                <h3>Michelada de Cereza</h3>
+                                <div class="text">Borde chamoy, escarchado de minisigi, cerezas, saborizante de cereza, limón, soda o cerveza.</div>
+                                <h6>$10.000</h6>
+                                <a href="https://wa.me/573205752841?text=%C2%A1Hola%20Chamoy%21%20Me%20gustar%C3%ADa%20hacer%20un%20pedido%20de%3A%20Michelada%20de%20Cereza" class="theme-btn style6">Hacer pedido</a>
+                            </div>
+                        </div>
+                        <div class="dishes-card style4" data-category="michelada frutal">
+                            <div class="dishes-thumb">
+                                <img src="assets/img/dishes/dishes2_3.png" alt="thumb">
+                            </div>
+                            <div class="dishes-content">
+                                <h3>Michelada de Maracuyá</h3>
+                                <div class="text">Borde Chamoy, escarchado de salimón, pulpa de maracuyá, saborizante de maracuyá, limón, soda o cerveza.</div>
+                                <h6>$10.000</h6>
+                                <a href="https://wa.me/573205752841?text=%C2%A1Hola%20Chamoy%21%20Me%20gustar%C3%ADa%20hacer%20un%20pedido%20de%3A%20Michelada%20de%20Maracuyá" class="theme-btn style6">Hacer pedido</a>
+                            </div>
+                        </div>
+                        <div class="dishes-card style4" data-category="michelada frutal">
+                            <div class="dishes-thumb">
+                                <img src="assets/img/dishes/dishes2_3.png" alt="thumb">
+                            </div>
+                            <div class="dishes-content">
+                                <h3>Michelada de Manzana verde</h3>
+                                <div class="text">Borde Chamoy, escarchado de minisigi, manzanas, saborizante de manzana, limón, soda o cerveza.</div>
+                                <h6>$10.000</h6>
+                                <a href="https://wa.me/573205752841?text=%C2%A1Hola%20Chamoy%21%20Me%20gustar%C3%ADa%20hacer%20un%20pedido%20de%3A%20Michelada%20de%20Manzana%20Verde" class="theme-btn style6">Hacer pedido</a>
+                            </div>
+                        </div>
+                        <div class="dishes-card style4" data-category="michelada frutal">
+                            <div class="dishes-thumb">
+                                <img src="assets/img/dishes/dishes2_3.png" alt="thumb">
+                            </div>
+                            <div class="dishes-content">
+                                <h3>Michelada de Tamarindo</h3>
+                                <div class="text">Borde de chamoy, escarchado de minisigi, trosos de tamarindo, limón, soda o cervesa.</div>
+                                <a href="https://wa.me/573205752841?text=%C2%A1Hola%20Chamoy%21%20Me%20gustar%C3%ADa%20hacer%20un%20pedido%20de%3A%20Michelada%20de%20Tamarindo" class="theme-btn style6">Hacer pedido</a>
+                                <a href="#" class="theme-btn style6">Hacer pedido</a>
+                            </div>
+                        </div>
+                        <div class="dishes-card style4" data-category="michelada frutal">
+                            <div class="dishes-thumb">
+                                <img src="assets/img/dishes/dishes2_3.png" alt="thumb">
+                            </div>
+                            <div class="dishes-content">
+                                <h3>Michelada de Gomitas</h3>
+                                <div class="text">Borde Chamoy, escarchado de minisigi,, gomitas, saborizante curazao, limón, soda o cerveza.</div>
+                                <h6>$18.000</h6>
+                                <a href="https://wa.me/573205752841?text=%C2%A1Hola%20Chamoy%21%20Me%20gustar%C3%ADa%20hacer%20un%20pedido%20de%3A%20Michelada%20de%20Gomitas" class="theme-btn style6">Hacer pedido</a>
+                            </div>
+                        </div>
+
+                        <div class="dishes-card style4" data-category="michelada envenenada">
+                            <div class="dishes-thumb">
+                                <img src="assets/img/dishes/dishes2_3.png" alt="thumb">
+                            </div>
+                            <div class="dishes-content">
+                                <h3>Maramango de Tequila</h3>
+                                <div class="text">Borde Chamoy, escarchado de tajín, saborizante de mango, maracuyá-mango, limón, tequila, gomitas, cerveza.</div>
+                                <h6>$17.000</h6>
+                                <a href="#" class="theme-btn style6">Hacer pedido</a>
+                            </div>
+                        </div>
+
+                        <div class="dishes-card style4" data-category="michelada envenenada">
+                            <div class="dishes-thumb">
+                                <img src="assets/img/dishes/dishes2_3.png" alt="thumb">
+                            </div>
+                            <div class="dishes-content">
+                                <h3>Cerezada de Vodka</h3>
+                                <div class="text">Borde Chamoy, escarchado de minisigui, saborizante de cereza, cerezas, limón, Vodka, gomitas cerveza.</div>
+                                <h6>$16.000</h6>
+                                <a href="#" class="theme-btn style6">Hacer pedido</a>
+                            </div>
+                        </div>
+
+                        <div class="dishes-card style4" data-category="michelada envenenada">
+                            <div class="dishes-thumb">
+                                <img src="assets/img/dishes/dishes2_3.png" alt="thumb">
+                            </div>
+                            <div class="dishes-content">
+                                <h3>Mexicana</h3>
+                                <div class="text">Borde Chamoy granadilla, escarchado de tajín, limón, Vodka, gomitas, cerveza.</div>
+                                <h6>$16.000</h6>
+                                <a href="#" class="theme-btn style6">Hacer pedido</a>
+                            </div>
+                        </div>
+
+                        <div class="dishes-card style4" data-category="michelada envenenada">
+                            <div class="dishes-thumb">
+                                <img src="assets/img/dishes/dishes2_3.png" alt="thumb">
+                            </div>
+                            <div class="dishes-content">
+                                <h3>Americana</h3>
+                                <div class="text">Borde Chamoy azul, escarchado de salimón, curazo azul, limón, Vodka, gomitas, cerveza.</div>
+                                <h6>$15.000</h6>
+                                <a href="#" class="theme-btn style6">Hacer pedido</a>
+                            </div>
+                        </div>
+
+                        <div class="dishes-card style4" data-category="michelada envenenada">
+                            <div class="dishes-thumb">
+                                <img src="assets/img/dishes/dishes2_3.png" alt="thumb">
+                            </div>
+                            <div class="dishes-content">
+                                <h3>Submarina</h3>
+                                <div class="text">Borde Chamoy, escarchado de salimón, limón, Wisky, saborizante de mango, mango picado, cerveza.</div>
+                                <h6>$15.000</h6>
+                                <a href="#" class="theme-btn style6">Hacer pedido</a>
+                            </div>
+                        </div>
+
+                        <div class="dishes-card style4" data-category="michelada especial">
+                            <div class="dishes-thumb">
+                                <img src="assets/img/dishes/dishes2_3.png" alt="thumb">
+                            </div>
+                            <div class="dishes-content">
+                                <h3>Sandifresh</h3>
+                                <div class="text">Borde Chamoy azul, borde de minisigui, limón, saborizante de cereza, fresa, sandia, soda, saborizante.</div>
+                                <h6>$16.000</h6>
+                                <a href="#" class="theme-btn style6">Hacer pedido</a>
+                            </div>
+                        </div>
+
+                        <div class="dishes-card style4" data-category="michelada especial">
+                            <div class="dishes-thumb">
+                                <img src="assets/img/dishes/dishes2_3.png" alt="thumb">
+                            </div>
+                            <div class="dishes-content">
+                                <h3>Luloboom</h3>
+                                <div class="text">Borde Chamoy, escarchado de minisigui, limón, granadilla, trosos de lulo, gomitas, un bonbonvoom, sprite o cerveza.</div>
+                                <h6>$17.000</h6>
+                                <a href="#" class="theme-btn style6">Hacer pedido</a>
+                            </div>
+                        </div>
+
+                        <div class="dishes-card style4" data-category="michelada especial">
+                            <div class="dishes-thumb">
+                                <img src="assets/img/dishes/dishes2_3.png" alt="thumb">
+                            </div>
+                            <div class="dishes-content">
+                                <h3>Wiki Wiki</h3>
+                                <div class="text">Borde Chamoy, escarchado de minisigui, manzana verde, limòn, kiwi, soda, cuatro o sprite.</div>
+                                <h6>$17.000</h6>
+                                <a href="#" class="theme-btn style6">Hacer pedido</a>
+                            </div>
+                        </div>
+
+                        <div class="dishes-card style4" data-category="michelada especial">
+                            <div class="dishes-thumb">
+                                <img src="assets/img/dishes/dishes2_3.png" alt="thumb">
+                            </div>
+                            <div class="dishes-content">
+                                <h3>Frutos verdes</h3>
+                                <div class="text">Borde Chamoy, escarchado con minisigui, mezcla de manzana verde, mango viche, kiwy, limòn, hielo, saborizante de mango, soda, cuatro o sprite</div>
+                                <h6>$16.000</h6>
+                                <a href="#" class="theme-btn style6">Hacer pedido</a>
+                            </div>
+                        </div>
+
+                        <div class="dishes-card style4" data-category="bebidas">
+                            <div class="dishes-thumb">
+                                <img src="assets/img/dishes/dishes2_2.png" alt="thumb">
+                            </div>
+                            <div class="dishes-content">
+                                <h3>Jugo en agua</h3>
+                                <div class="text">Mango - Maracuya - Mora</div>
+                                <h6>$6.000</h6>
+                                <a href="#" class="theme-btn style6">Hacer pedido</a>
+                            </div>
+                        </div>
+
+                        <div class="dishes-card style4" data-category="bebidas">
+                            <div class="dishes-thumb">
+                                <img src="assets/img/dishes/dishes2_2.png" alt="thumb">
+                            </div>
+                            <div class="dishes-content">
+                                <h3>Jugo en leche</h3>
+                                <div class="text">Mango - Maracuya - Mora</div>
+                                <h6>$8.000</h6>
+                                <a href="#" class="theme-btn style6">Hacer pedido</a>
+                            </div>
+                        </div>
+
+                    </div>
+                        
+
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Footer Section    S T A R T -->
+    <footer class="footer-section bg-title fix">
+        <div class="footer-widgets-wrapper">
+            <div class="shape1 float-bob-y d-none d-xxl-block"><img src="assets/img/shape/footerShape1_1.png"
+                    alt="shape"></div>
+            <div class="shape2 d-none d-xxl-block"><img src="assets/img/shape/footerShape1_2.png" alt="shape"></div>
+            <div class="shape3 d-none d-xxl-block"><img src="assets/img/shape/footerShape1_3.png" alt="shape"></div>
+            <div class="shape4  d-none d-xxl-block"><img src="assets/img/shape/footerShape1_4.png" alt="shape"></div>
+            <div class="container">
+                <div class="footer-top">
+                    <div class="row gy-4">
+                        <div class="col-lg-4">
+                            <div class="fancy-box">
+                                <div class="item1"><i class="fa-solid fa-location-dot"></i></div>
+                                <div class="item2">
+                                    <h6>Ubicación</h6>
+                                    <p>La Milagrosa </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-4 d-flex justify-content-start justify-content-lg-end">
+                            <div class="fancy-box">
+                                <div class="item1"><i class="fa-solid fa-envelope"></i></div>
+                                <div class="item2">
+                                    <h6>enciar email</h6>
+                                    <p>chamoymicheladas@gmail.com</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-4 d-flex justify-content-start justify-content-lg-end">
+                            <div class="fancy-box">
+                                <div class="item1"><i class="fa-regular fa-phone-volume"></i></div>
+                                <div class="item2">
+                                    <h6>Whatsapp</h6>
+                                    <p>+88 0123 654 99</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-wrapper d-flex align-items-center justify-content-between">
+                    <p class="wow fadeInLeft" data-wow-delay=".3s">
+                        © All Copyright 2026 by <a href="#">Sneyder</a>
+                    </p>
+                    <ul class="brand-logo wow fadeInRight" data-wow-delay=".5s">
+                        <li>
+                            <a class="text-white" href="contact.html">
+                                Terms & Condition
+                            </a>
+                        </li>
+                        <li>
+                            <a class="text-white" href="contact.html">
+                                Privacy Policy
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    
+
+    <!--<< All JS Plugins >>-->
+    <script src="assets/js/jquery-3.7.1.min.js"></script>
+    <!--<< Bootstrap Js >>-->
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <!--<< Waypoints Js >>-->
+    <script src="assets/js/jquery.waypoints.js"></script>
+    <!--<< Counterup Js >>-->
+    <script src="assets/js/jquery.counterup.min.js"></script>
+    <!--<< Viewport Js >>-->
+    <script src="assets/js/viewport.jquery.js"></script>
+    <!--<< Magnific popup Js >>-->
+    <script src="assets/js/magnific-popup.min.js"></script>
+    <!--<< Tilt Js >>-->
+    <script src="assets/js/tilt.min.js"></script>
+    <!--<< Swiper Slider Js >>-->
+    <script src="assets/js/swiper-bundle.min.js"></script>
+    <!--<< MeanMenu Js >>-->
+    <script src="assets/js/jquery.meanmenu.min.js"></script>
+    <!--<< Wow Animation Js >>-->
+    <script src="assets/js/wow.min.js"></script>
+    <!--<< Nice Select Js >>-->
+    <script src="assets/js/nice-select.min.js"></script>
+    <!--<< Main.js >>-->
+    <script src="assets/js/main.js"></script>
+    <script>
+    document.addEventListener("DOMContentLoaded", function() {
+        // 1. Buscamos todos los productos por su clase
+        const productos = document.querySelectorAll('.dishes-card.style4');
+        const total = productos.length;
+
+        // 2. Buscamos el elemento de texto (clase woocommerce-result-count)
+        const contadorEtiqueta = document.querySelector('.woocommerce-result-count');
+
+        // 3. Actualizamos el texto dinámicamente
+        if (contadorEtiqueta) {
+            contadorEtiqueta.innerText = `Showing 1 – ${total} of ${total} Result`;
+        }
+    });
+</script>
+<script>
+        document.addEventListener("DOMContentLoaded", function() {
+            const filters = document.querySelectorAll('.filter-btn');
+            const products = document.querySelectorAll('.dishes-card');
+            const countLabel = document.getElementById('product-count');
+
+            function updateDisplay(filterValue) {
+                let visibleCount = 0;
+
+                products.forEach(product => {
+                    const category = product.getAttribute('data-category');
+                    
+                    if (filterValue === 'all' || category === filterValue) {
+                        product.classList.remove('hidden');
+                        visibleCount++;
+                    } else {
+                        product.classList.add('hidden');
+                    }
+                });
+
+                countLabel.innerText = `Mostrando ${visibleCount} de ${products.length} platos encontrados`;
+            }
+
+            filters.forEach(btn => {
+                btn.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    
+                    // Manejo visual de botones
+                    filters.forEach(f => f.classList.remove('active-filter'));
+                    btn.classList.add('active-filter');
+
+                    // Filtrado real
+                    const target = btn.getAttribute('data-filter');
+                    updateDisplay(target);
+                });
+            });
+
+            // Inicializar contador
+            updateDisplay('all');
+        });
+    </script>
+    
+</body>
+
+</html>
